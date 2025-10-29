@@ -1,0 +1,435 @@
+body {
+    background-color: rgb(48, 46, 46);
+    width: 100%;
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(48, 46, 46);
+}
+
+
+.logo img {
+    width: 82px;
+    height: 50px;
+    margin-left: 20px;
+}
+
+
+.search img {
+    width: 35px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+.inicio {
+    background-image: url(../images/background.png);
+    height: 84vh;
+    background-size: cover;
+    background-position: center;
+    padding: 7rem;
+}
+
+.informacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top: 130px;
+}
+
+.informacion h2 {
+    font-weight: lighter;
+    color: #fff;
+    font-size: 60px;   
+}
+
+.informacion p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: lighter;
+    width: 25%;
+    color: #fff;
+    font-size: 20px;
+    margin-top: -20px;  
+}
+
+.informacion a {
+    color: #fff;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgb(255, 94, 0);
+    border-radius: 1px;
+}
+
+.informacion a h2 {
+    margin-top: 7px;
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.parte1 {
+    background-color: rgb(255, 94, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.parte1 h2 {
+    color: #fff;
+    font-size: 60px;
+    font-family:'Oswald', sans-serif;
+}
+
+.parte1 p {
+    color: #fff;
+    font-size: 20px;
+    margin-top: -20px;
+    margin-bottom: 40px;
+    font-family: 'Montserrat', sans-serif;
+    width: 50%;
+    text-align: center;
+}
+
+.posiciones {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.posicion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.posicion img {
+    width: 70%;
+    height: 70%;
+    margin-bottom: -20px;
+}
+
+.punto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(48, 46, 46);
+    width: 70%;
+    text-align: center;
+}
+
+.punto h3 {
+    font-size: 30px;
+    color: #fff;
+    font-family:'Oswald', sans-serif;
+}
+
+.punto p {
+    font-size: 13px;
+    color: #fff;
+    margin-top: -20px;
+    width: 65%;
+}
+
+.parte2 {
+    background-color: rgb(48, 46, 46);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 7rem;
+}
+
+.parte2 h2 {
+    font-family:'Oswald', sans-serif;
+    font-weight: bolder;
+    color: #fff;
+    font-size: 60px;
+    margin-top: -45px;
+}
+
+.parte2 p {
+    font-weight: lighter;
+    width: 55%;
+    color: #fff;
+    font-size: 20px;
+    margin-top: -20px;  
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.medallas {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.punto2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    background-color: rgb(255, 94, 0);
+    width: 30%;
+    height: 500px;
+    margin-top: 30px;
+    gap: 20px;
+    text-align: center;
+    margin-bottom: -30px;
+}
+
+.punto2 img {
+    width: 30%;
+    height: 30%;
+    margin-bottom: -20px;
+}
+
+.punto2 p {
+    font-size: 15px;
+    color: #fff;
+    margin-top: -20px;
+}
+
+.punto2 h3 {
+    font-family:'Oswald', sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    color: #fff;
+}
+
+.boton {
+    color: #fff;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgb(48, 46, 46);
+    border-radius: 1px;
+}
+
+.boton h3 {
+    margin-top: 7px;
+    font-size: 25px;
+    font-family:'Oswald', sans-serif;
+    font-weight: lighter;
+}
+
+
+.footer {
+    background-color: rgb(255, 94, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.footer p {
+    color: #fff;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: lighter;
+}
+
+@media (max-width:1279px){
+    .informacion h2 {
+        font-size: 50px;
+    }
+
+    .informacion p {
+        width: 40%;
+        font-size: 18px;
+    }
+
+    .parte1 h2, .parte2 h2 {
+        font-size: 50px;
+    }
+
+    .parte1 p, .parte2 p {
+        width: 70%;
+    }
+
+    .punto2 {
+        height: 450px;
+    }
+
+    .punto2 h3 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width:920px){
+    .informacion {
+        align-items: center;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    .informacion h2 {
+        font-size: 45px;
+    }
+
+    .informacion p {
+        width: 60%;
+        font-size: 18px;
+    }
+
+    .parte1 p, .parte2 p {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    .posiciones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .medallas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .punto2 {
+        width: 60%;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 45px;
+    }
+
+    .search img {
+        width: 30px;
+        height: 25px;
+    }
+}
+
+@media (max-width:768px){
+	.inicio {
+        padding: 4rem;
+    }
+
+    .informacion h2 {
+        font-size: 38px;
+    }
+
+    .informacion p {
+        width: 80%;
+        font-size: 16px;
+    }
+
+    .informacion a {
+        width: 180px;
+        height: 40px;
+    }
+
+    .parte1 h2, .parte2 h2 {
+        font-size: 40px;
+    }
+
+    .parte1 p, .parte2 p {
+        font-size: 16px;
+        width: 90%;
+    }
+
+    .posiciones img, .punto2 img {
+        width: 50%;
+    }
+
+    .punto2 {
+        width: 80%;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .boton {
+        width: 150px;
+        height: 40px;
+    }
+
+    .boton h3 {
+        font-size: 20px;
+    }
+
+    .footer p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px){
+	.header {
+        flex-direction: column;
+        padding: 0.5rem;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 40px;
+        margin-left: 0;
+    }
+
+    .search img {
+        width: 25px;
+        height: 20px;
+        margin-right: 0;
+    }
+
+    .inicio {
+        padding: 2rem;
+        height: auto;
+        text-align: center;
+    }
+
+    .informacion {
+        margin-top: 80px;
+    }
+
+    .informacion h2 {
+        font-size: 28px;
+    }
+
+    .informacion p {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .informacion a {
+        width: 150px;
+        height: 35px;
+    }
+
+    .parte1 h2, .parte2 h2 {
+        font-size: 28px;
+    }
+
+    .parte1 p, .parte2 p {
+        font-size: 14px;
+        width: 95%;
+    }
+
+    .punto h3 {
+        font-size: 22px;
+    }
+
+    .punto p {
+        font-size: 12px;
+    }
+
+    .posiciones, .medallas {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .punto2 {
+        width: 90%;
+    }
+
+    .footer p {
+        text-align: center;
+        font-size: 12px;
+    }
+}
